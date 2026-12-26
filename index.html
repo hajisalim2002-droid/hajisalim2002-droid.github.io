@@ -197,45 +197,97 @@
 </main><footer><div class="container">Designed and Developed by  Haji Salim Jawa© 2026 · Registered and licenced Environmental Health Practitioner · Public Health & Environmental Health</div></footer>
 <div id="modal" class="modal" role="dialog" aria-modal="true"><div class="modalbox"><button class="close" aria-label="Close">×</button><div id="modalcontent"></div></div></div>
 <script>
-const projects=[
-['Undergraduate Research Project','Research','MUHAS • 2025','Healthcare waste management KAP research among undergraduate clinical students at MUHAS.','305 respondents','SPSS • KAP • Research'],
-['Healthcare Waste Management Research','Research','MUHAS • 2025','Assessment of knowledge, attitude and practice on healthcare waste management among clinical students.','Knowledge: 71.5% adequate • Attitude: 74.4% positive • Practice: 82.3% good','Healthcare Waste • Data Analysis'],
-['Teaching Rotation','Teaching','Mpwapwa Institute • Dec 2025–Jan 2026','Delivered teaching activities for NTA Level 4 Basic Computer Applications under EHT 04107.','Teaching rotation completed','Teaching • ICT • Assessment'],
-['Computer Applications Training','Teaching','Mpwapwa • 2025–2026','Supported learning in basic computer applications and practical digital skills.','NTA Level 4','Microsoft Office • Teaching'],
-['Food Premises Inspection','Environmental Health','Igunga • 2026','Conducted/supporting field inspection of food premises for hygiene and compliance.','Field inspections completed','Inspection • Food Safety'],
-['TBS Premises Registration','Food Safety','Igunga • 2026','Supported inspection and registration-related activities for premises under food/product safety requirements.','23 inspected; 19 permits','Inspection • Compliance'],
-['Food Fortification Survey','Food Safety','Igunga • 2026','Supported field surveillance of fortified food products and retail premises.','414 vs 400 target (103.5%)','Food Safety • Field Data'],
-['Drinking Water Quality Surveillance','WASH','Tabora • 2026','Supported monitoring of drinking-water quality using physical, chemical and microbiological indicators.','Mwakipanga: 30 NTU; 87 CFU/100 mL','Water Safety • WASH'],
-['Sanitation Promotion','WASH','Tabora • 2026','Supported sanitation promotion and environmental-health activities at community level.','Community field practice','Sanitation • Health Promotion'],
-['Larviciding','Vector Control','Tabora • 2026','Supported sensitisation and larviciding activities with CHWs and VEOs using biological larvicides.','Bti & Bsph used','Vector Control • Community'],
-['Community Health Sensitisation','Community','Tabora • 2026','Engaged community structures during public-health and vector-control activities.','CHWs & VEOs engaged','Health Promotion • Communication'],
-['nOPV2 Round 1','Public Health','Tabora • Mar 2026','Supported/supervised the first nOPV2 vaccination campaign round.','Campaign support completed','Immunisation • Field Supervision • KoboTool and ODK'],
-['nOPV2 Round 2','Public Health','Tabora • May 2026','Supported/supervised the second nOPV2 vaccination campaign round.','Round 1: 18,015 vaccinated (125.68%). Round 2: 19,266 vaccinated (106.94%). 826 vials issued; zero reported lost.','Immunisation • Field Supervision'],
-['OPD Top Ten Disease Analysis','Data & Digital','Igunga • Jan–Jun 2026','Analysed OPD attendance and leading diagnoses to describe local disease patterns.','130,877 OPD attendances','Data Analysis • Surveillance'],
-['Monthly Disease Trend Analysis','Data & Digital','Igunga • Jul–Sep 2026','Reviewed monthly disease trends and changes in selected diagnoses including URIs and malaria.','August OPD: 14,154','Trend Analysis • Surveillance'],
-['Regional Top Ten Disease Analysis','Data & Digital','Tabora Region • FY 2025–2026','Reviewed regional disease burden using reported top-ten diagnosis data.','URIs: 115,954 (32.36%)','Regional Data • Analysis'],
-['IPC Supervision','Healthcare Environmental Health','Tabora • 2026','Participated in healthcare-facility IPC supervision and environmental-health assessment.','Facility-level supervision','IPC • WASH • Risk Assessment'],
-['Healthcare Waste Management Activities','Healthcare Environmental Health','Tabora • 2026','Applied healthcare-waste management principles during facility-based environmental-health practice.','Field practice','HCWM • Environmental Health'],
-['Cold-Chain Management','Public Health','Tabora • 2026','Participated in vaccine cold-chain management and immunisation support activities.','Field practice','Cold Chain • Immunisation'],
-['Municipal Environmental Health Inspection','Environmental Health','Tabora Municipal • 2026','Supported municipal environmental-health inspections and compliance activities.','156 premises inspected','Inspection • Compliance'],
-['Municipal Compliance Follow-up','Environmental Health','Tabora Municipal • 2026','Supported follow-up on environmental-health compliance notices.','83 served with notices','Compliance • Enforcement Support'],
-['Regional Public Health Activities','Public Health','Tabora Region • 2026','Participated in regional public-health activities and coordination across health systems.','Regional field rotation','Public Health • Coordination'],
-['Regional Disease Surveillance','Public Health','Tabora Region • 2026','Supported disease surveillance and interpretation of reported health data.','Regional surveillance','Surveillance • Reporting'],
-['Regional Health Data Analysis','Data & Digital','Tabora Region • 2026','Reviewed and interpreted regional health data for reporting and public-health understanding.','Evidence-based reporting','Data • Interpretation'],
-['Port Health Surveillance','Port Health','Tabora Airport • 2026','Supported Port Health activities and aircraft inspection using the Afya Msafiri system.','10,783 aircraft inspected','Port Health • Afya Msafiri'],
-['International Aircraft Inspection','Port Health','Tabora Airport • Jan–Oct 2026','Supported inspection of international aircraft arrivals/departures.','199/203 = 98.03%','Aircraft Inspection • Port Health'],
-['Domestic Aircraft Inspection','Port Health','Tabora Airport • Jan–Oct 2026','Supported inspection of domestic aircraft movements.','10,584/10,787 = 98.12%','Aircraft Inspection • Port Health'],
-['WASH FIT Training','WASH','Njombe • 2026','Participated in a three-day WASH FIT refresher training at NSSF Hall, Njombe Town Council.','WHO/UNICEF WASH FIT','WASH • Risk Assessment'],
-['KoboToolbox EHAMS','Data & Digital','Tanzania • 2026','Designed a concept for Environmental Health Monitoring using KoboToolbox and cascading geography.','Region → Council → Ward → Village → Sub-village','KoboToolbox • EHAMS'],
-['Digital Data Collection','Data & Digital','Tanzania • 2026','Applied digital data-collection concepts for environmental-health monitoring and field surveillance.','KoboToolbox','Digital Health • Data'],
-['Health Data Analysis','Data & Digital','Tanzania • 2026','Worked with public-health datasets for cleaning, summarisation, interpretation and reporting.','SPSS • Excel • R/STATA exposure','Data Analysis • Reporting'],
-['Blood Donation','Community','Community • 2025','Participated in voluntary blood donation through community charity activities.','Community service','Community Health'],
-['Hospital Cleaning','Community','Community • 2025','Participated in hospital environmental cleaning activities.','Community service','Environmental Health • Service'],
-['Tree Planting','Community','Community • 2025','Participated in tree-planting activities supporting environmental stewardship.','Community service','Environment • Community'],
-['Sanitary Pad Distribution','Community','Community • 2025','Sanitary pad distribution.','Community service','Community Support • Health'],
-['WASH Training','WASH','Built practical knowledge in WASH facility improvement and risk prioritisation through refresher training.','3-day refresher training','WASH • Facility Improvement'],
-['Professional Field Learning','Professional Development','Tanzania • 2025–2026','Integrated academic learning with supervised field practice across teaching, district, municipal and regional settings.','4 rotation settings','Field Practice • Professional Growth']
-];
+const projects = [
+    [
+        'Healthcare Waste Management KAP Research',
+        'Research',
+        'MUHAS • 2025',
+        'Research on healthcare waste management among undergraduate clinical students.',
+        '305 participants | 71.5% Knowledge | 74.4% Attitude | 82.3% Practice',
+        'SPSS • KAP • Research'
+    ],
+
+    [
+        'Teaching & Computer Applications',
+        'Teaching',
+        'Mpwapwa Institute • 2025–2026',
+        'Teaching rotation in Basic Computer Applications, EHT 04107.',
+        'NTA Level 4',
+        'Teaching • ICT • Assessment'
+    ],
+
+    [
+        'Food Safety & Premises Inspection',
+        'Food Safety',
+        'Igunga • 2026',
+        'Food premises inspection, compliance and food fortification surveillance.',
+        '23 premises inspected | 19 permits | 414/400 products surveyed',
+        'Food Safety • Inspection • Compliance'
+    ],
+
+    [
+        'Drinking Water Quality Surveillance',
+        'WASH',
+        'Tabora • 2026',
+        'Drinking-water quality monitoring using physical, chemical and microbiological indicators.',
+        'Mwakipanga: 30 NTU | 87 CFU/100 mL',
+        'Water Quality • WASH'
+    ],
+
+    [
+        'nOPV2 Vaccination Campaign',
+        'Public Health',
+        'Tabora • 2026',
+        'Supported and supervised nOPV2 vaccination activities across two campaign rounds.',
+        'Round 1: 18,015 | Round 2: 19,266 vaccinated | 826 vials issued | 0 reported lost',
+        'Immunisation • Supervision • Data Reporting'
+    ],
+
+    [
+        'OPD Disease Surveillance Analysis',
+        'Data & Digital',
+        'Igunga • 2026',
+        'Analysed OPD records and disease trends to support public-health reporting.',
+        '130,877 OPD records analysed',
+        'Data Analysis • Surveillance • Reporting'
+    ],
+
+    [
+        'Municipal Environmental Health Inspection',
+        'Environmental Health',
+        'Tabora Municipal • 2026',
+        'Environmental-health inspections and compliance follow-up.',
+        '156 premises inspected | 83 served with notices',
+        'Inspection • Compliance'
+    ],
+
+    [
+        'Port Health Aircraft Surveillance',
+        'Port Health',
+        'Tabora Airport • 2026',
+        'Aircraft health inspections and digital Port Health surveillance using Afya Msafiri.',
+        '10,783 aircraft inspected | 98.12% inspection coverage',
+        'Port Health • Afya Msafiri'
+    ],
+
+    [
+        'Environmental Health Monitoring System',
+        'Digital Health',
+        'Tanzania • 2026',
+        'Developed a KoboToolbox-based concept for structured environmental-health monitoring.',
+        '5 geographic levels: Region → Council → Ward → Village → Sub-village',
+        'KoboToolbox • EHAMS • Digital Data'
+    ],
+
+    [
+        'WASH FIT Refresher Training',
+        'Professional Development',
+        'Njombe • 2026',
+        'Participated in a three-day WASH FIT refresher training.',
+        '3-day training | WHO/UNICEF approach',
+        'WASH • Risk Assessment • Facility Improvement'
+    ]
+];;
 const categories=['All',...new Set(projects.map(p=>p[1]))];const filters=document.getElementById('filters');const grid=document.getElementById('workgrid');const search=document.getElementById('search');let active='All';
 function renderFilters(){filters.innerHTML=categories.map(c=>`<button class="filter ${c===active?'active':''}" data-cat="${c}">${c}</button>`).join('');filters.querySelectorAll('button').forEach(b=>b.onclick=()=>{active=b.dataset.cat;renderFilters();renderProjects()})}
 function renderProjects(){const q=search.value.toLowerCase();const list=projects.filter(p=>(active==='All'||p[1]===active)&&p.join(' ').toLowerCase().includes(q));grid.innerHTML=list.map((p,i)=>`<article class="card project"><div class="meta">${p[1]} · ${p[2]}</div><h3>${p[0]}</h3><p>${p[3]}</p><div class="bottom"><span class="result">${p[4]}</span><button onclick="openProject(${projects.indexOf(p)})">View project →</button></div></article>`).join('')||'<div class="card"><h3>No matching activity</h3><p>Try another search term or category.</p></div>'}
